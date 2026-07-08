@@ -1,0 +1,5 @@
+dash==4.1.0
+numpy==2.4.6
+pandas==3.0.3
+plotly==6.7.0
+pm4py==2.7.22.3

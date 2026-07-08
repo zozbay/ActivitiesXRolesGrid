@@ -1,4 +1,8 @@
-pmva/
 __pycache__/
 *.pyc
-.env
+.venv/
+pmva/
+data/*.xes
+!data/SepsisCases-EventLog.xes
+.DS_Store
+dontcommit/
